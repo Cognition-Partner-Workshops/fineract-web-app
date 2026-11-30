@@ -1251,7 +1251,15 @@
       "Date": "Tarehe",
       "Secure & Reliable": "Salama na ya Kuaminika",
       "Community Driven": "Inaendeshwa na Jumuiya",
-      "Global Impact": "Athari ya Kimataifa"
+      "Global Impact": "Athari ya Kimataifa",
+      "Client Photo": "Picha ya mteja",
+      "Savings Account Image": "Picha ya akaunti ya akiba",
+      "Shares Account Image": "Picha ya akaunti ya hisa",
+      "Group Image": "Picha ya kikundi",
+      "Center Image": "Picha ya kituo",
+      "Fixed Deposit Account Image": "Picha ya akaunti ya amana ya muda maalum",
+      "Recurring Deposit Account Image": "Picha ya akaunti ya amana ya kujirudia",
+      "User Profile": "Wasifu wa mtumiaji"
     },
     "inputs": {
       "accounting": {

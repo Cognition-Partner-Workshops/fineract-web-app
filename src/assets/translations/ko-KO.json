@@ -1254,7 +1254,15 @@
       "Date": "날짜",
       "Secure & Reliable": "안전하고 신뢰할 수 있음",
       "Community Driven": "커뮤니티 주도형",
-      "Global Impact": "글로벌 영향"
+      "Global Impact": "글로벌 영향",
+      "Client Photo": "고객 사진",
+      "Savings Account Image": "저축 계좌 이미지",
+      "Shares Account Image": "주식 계좌 이미지",
+      "Group Image": "그룹 이미지",
+      "Center Image": "센터 이미지",
+      "Fixed Deposit Account Image": "정기 예금 계좌 이미지",
+      "Recurring Deposit Account Image": "적금 계좌 이미지",
+      "User Profile": "사용자 프로필"
     },
     "inputs": {
       "accounting": {
