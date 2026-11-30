@@ -845,6 +845,8 @@
       "is": "ir",
       "Is": "Ir",
       "is required": "ir nepieciešams",
+      "pass is required": "ir nepieciešams",
+      "pass min length": "jābūt vismaz {{length}} rakstzīmēm",
       "least one uppercase": "vismaz viens lielais burts",
       "lowercase and special character": "mazie burti un īpašais rakstzīmes",
       "must be": "jābūt",

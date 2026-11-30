@@ -843,6 +843,8 @@
       "is": "छ",
       "Is": "छ",
       "is required": "आवश्यक",
+      "pass is required": "आवश्यक",
+      "pass min length": "कम्तिमा {{length}} वर्णको हुनुपर्छ",
       "least one uppercase": "कम्तिमा एउटा अपरकेस",
       "lowercase and special character": "सानो अक्षर र विशेष वर्ण",
       "must be": "हुनै पर्छ",

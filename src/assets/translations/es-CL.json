@@ -844,6 +844,8 @@
       "is": "es",
       "Is": "Es",
       "is required": "se requiere",
+      "pass is required": "se requiere",
+      "pass min length": "debe tener al menos {{length}} caracteres",
       "least one uppercase": "menos una mayúscula",
       "lowercase and special character": "minúsculas y caracteres especiales",
       "must be": "debe ser",

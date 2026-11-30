@@ -845,6 +845,8 @@
       "is": "ni",
       "Is": "Ni",
       "is required": "inahitajika",
+      "pass is required": "inahitajika",
+      "pass min length": "lazima iwe na angalau herufi {{length}}",
       "least one uppercase": "angalau herufi kubwa moja",
       "lowercase and special character": "herufi ndogo na maalum",
       "must be": "lazima iwe",
