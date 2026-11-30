@@ -1255,7 +1255,15 @@
       "Date": "Datums",
       "Secure & Reliable": "Drošs un uzticams",
       "Community Driven": "Kopienas vadīts",
-      "Global Impact": "Globālā ietekme"
+      "Global Impact": "Globālā ietekme",
+      "Client Photo": "Klienta fotoattēls",
+      "Savings Account Image": "Krājkonta attēls",
+      "Shares Account Image": "Akciju konta attēls",
+      "Group Image": "Grupas attēls",
+      "Center Image": "Centra attēls",
+      "Fixed Deposit Account Image": "Termiņnoguldījuma konta attēls",
+      "Recurring Deposit Account Image": "Regulārā noguldījuma konta attēls",
+      "User Profile": "Lietotāja profils"
     },
     "inputs": {
       "accounting": {

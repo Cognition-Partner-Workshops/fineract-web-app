@@ -1258,7 +1258,15 @@
       "Date": "Date",
       "Secure & Reliable": "Secure & Reliable",
       "Community Driven": "Community Driven",
-      "Global Impact": "Global Impact"
+      "Global Impact": "Global Impact",
+      "Client Photo": "Client photo",
+      "Savings Account Image": "Savings account image",
+      "Shares Account Image": "Shares account image",
+      "Group Image": "Group image",
+      "Center Image": "Center image",
+      "Fixed Deposit Account Image": "Fixed deposit account image",
+      "Recurring Deposit Account Image": "Recurring deposit account image",
+      "User Profile": "User profile"
     },
     "inputs": {
       "accounting": {

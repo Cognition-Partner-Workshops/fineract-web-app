@@ -1255,7 +1255,15 @@
       "Date": "Date",
       "Secure & Reliable": "Sécurisé et fiable",
       "Community Driven": "Axé sur la communauté",
-      "Global Impact": "Impact mondial"
+      "Global Impact": "Impact mondial",
+      "Client Photo": "Photo du client",
+      "Savings Account Image": "Image du compte d'épargne",
+      "Shares Account Image": "Image du compte de parts sociales",
+      "Group Image": "Image du groupe",
+      "Center Image": "Image du centre",
+      "Fixed Deposit Account Image": "Image du compte de dépôt à terme",
+      "Recurring Deposit Account Image": "Image du compte de dépôt récurrent",
+      "User Profile": "Profil utilisateur"
     },
     "inputs": {
       "accounting": {

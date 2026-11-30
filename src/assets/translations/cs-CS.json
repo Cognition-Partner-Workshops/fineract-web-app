@@ -1254,7 +1254,15 @@
       "Date": "Datum",
       "Secure & Reliable": "Bezpečné a spolehlivé",
       "Community Driven": "Komunitně řízené",
-      "Global Impact": "Globální dopad"
+      "Global Impact": "Globální dopad",
+      "Client Photo": "Fotografie klienta",
+      "Savings Account Image": "Obrázek spořicího účtu",
+      "Shares Account Image": "Obrázek účtu akcií",
+      "Group Image": "Obrázek skupiny",
+      "Center Image": "Obrázek centra",
+      "Fixed Deposit Account Image": "Obrázek účtu termínovaného vkladu",
+      "Recurring Deposit Account Image": "Obrázek účtu pravidelného vkladu",
+      "User Profile": "Uživatelský profil"
     },
     "inputs": {
       "accounting": {
