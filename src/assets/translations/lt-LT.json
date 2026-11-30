@@ -845,6 +845,7 @@
       "is": "yra",
       "Is": "Yra",
       "is required": "yra būtinas",
+      "must be at least characters": "turi būti bent {{ requiredLength }} simbolių",
       "least one uppercase": "bent viena didžioji raidė",
       "lowercase and special character": "mažosios raidės ir specialusis simbolis",
       "must be": "privalo būti",

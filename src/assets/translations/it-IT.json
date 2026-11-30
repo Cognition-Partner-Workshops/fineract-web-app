@@ -845,6 +845,7 @@
       "is": "È",
       "Is": "È",
       "is required": "è obbligatorio",
+      "must be at least characters": "deve contenere almeno {{ requiredLength }} caratteri",
       "least one uppercase": "almeno una maiuscola",
       "lowercase and special character": "caratteri minuscoli e speciali",
       "must be": "deve essere",

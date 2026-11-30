@@ -845,6 +845,7 @@
       "is": "ni",
       "Is": "Ni",
       "is required": "inahitajika",
+      "must be at least characters": "lazima iwe na angalau herufi {{ requiredLength }}",
       "least one uppercase": "angalau herufi kubwa moja",
       "lowercase and special character": "herufi ndogo na maalum",
       "must be": "lazima iwe",

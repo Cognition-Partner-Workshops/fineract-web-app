@@ -54,10 +54,10 @@
             }
           </button>
         }
-        @if (loginForm.controls.password.hasError('required')) {
+        @if (loginForm.controls.password.invalid) {
           <mat-error>
             {{ 'labels.inputs.Password' | translate }}
-            <strong>{{ 'labels.commons.pass is required' | translate }}</strong>
+            <strong>{{ getErrorMessage('password') }}</strong>
           </mat-error>
         }
       </mat-form-field>
