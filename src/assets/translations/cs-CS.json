@@ -845,6 +845,7 @@
       "is": "je",
       "Is": "Je",
       "is required": "je požadováno",
+      "must be at least characters": "musí mít alespoň {{ requiredLength }} znaků",
       "least one uppercase": "alespoň jedno velké písmeno",
       "lowercase and special character": "malá písmena a speciální znak",
       "must be": "musí být",
