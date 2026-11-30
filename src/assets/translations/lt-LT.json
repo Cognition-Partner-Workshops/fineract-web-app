@@ -845,6 +845,8 @@
       "is": "yra",
       "Is": "Yra",
       "is required": "yra būtinas",
+      "pass is required": "yra būtinas",
+      "pass min length": "turi būti bent {{length}} simbolių",
       "least one uppercase": "bent viena didžioji raidė",
       "lowercase and special character": "mažosios raidės ir specialusis simbolis",
       "must be": "privalo būti",
@@ -1253,7 +1255,15 @@
       "Date": "Data",
       "Secure & Reliable": "Saugu ir patikima",
       "Community Driven": "Bendruomenės varomas",
-      "Global Impact": "Pasaulinis poveikis"
+      "Global Impact": "Pasaulinis poveikis",
+      "Client Photo": "Kliento nuotrauka",
+      "Savings Account Image": "Taupomosios sąskaitos paveikslėlis",
+      "Shares Account Image": "Akcijų sąskaitos paveikslėlis",
+      "Group Image": "Grupės paveikslėlis",
+      "Center Image": "Centro paveikslėlis",
+      "Fixed Deposit Account Image": "Terminuoto indėlio sąskaitos paveikslėlis",
+      "Recurring Deposit Account Image": "Periodinio indėlio sąskaitos paveikslėlis",
+      "User Profile": "Vartotojo profilis"
     },
     "inputs": {
       "accounting": {

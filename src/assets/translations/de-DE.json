@@ -845,6 +845,8 @@
       "is": "Ist",
       "Is": "Ist",
       "is required": "ist erforderlich",
+      "pass is required": "ist erforderlich",
+      "pass min length": "muss mindestens {{length}} Zeichen lang sein",
       "least one uppercase": "mindestens ein Großbuchstabe",
       "lowercase and special character": "Kleinbuchstaben und Sonderzeichen",
       "must be": "muss sein",
@@ -1253,7 +1255,15 @@
       "Date": "Datum",
       "Secure & Reliable": "Sicher und zuverlässig",
       "Community Driven": "Gemeinschaftsorientiert",
-      "Global Impact": "Globale Auswirkungen"
+      "Global Impact": "Globale Auswirkungen",
+      "Client Photo": "Kundenfoto",
+      "Savings Account Image": "Bild des Sparkontos",
+      "Shares Account Image": "Bild des Anteilskontos",
+      "Group Image": "Gruppenbild",
+      "Center Image": "Bild des Zentrums",
+      "Fixed Deposit Account Image": "Bild des Festgeldkontos",
+      "Recurring Deposit Account Image": "Bild des Sparplankontos",
+      "User Profile": "Benutzerprofil"
     },
     "inputs": {
       "accounting": {

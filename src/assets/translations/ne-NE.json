@@ -843,6 +843,8 @@
       "is": "छ",
       "Is": "छ",
       "is required": "आवश्यक",
+      "pass is required": "आवश्यक",
+      "pass min length": "कम्तिमा {{length}} वर्णको हुनुपर्छ",
       "least one uppercase": "कम्तिमा एउटा अपरकेस",
       "lowercase and special character": "सानो अक्षर र विशेष वर्ण",
       "must be": "हुनै पर्छ",
@@ -1251,7 +1253,15 @@
       "Date": "मिति",
       "Secure & Reliable": "सुरक्षित र भरपर्दो",
       "Community Driven": "समुदाय संचालित",
-      "Global Impact": "विश्वव्यापी प्रभाव"
+      "Global Impact": "विश्वव्यापी प्रभाव",
+      "Client Photo": "ग्राहकको फोटो",
+      "Savings Account Image": "बचत खाताको तस्बिर",
+      "Shares Account Image": "शेयर खाताको तस्बिर",
+      "Group Image": "समूहको तस्बिर",
+      "Center Image": "केन्द्रको तस्बिर",
+      "Fixed Deposit Account Image": "मुद्दती निक्षेप खाताको तस्बिर",
+      "Recurring Deposit Account Image": "आवर्ती निक्षेप खाताको तस्बिर",
+      "User Profile": "प्रयोगकर्ता प्रोफाइल"
     },
     "inputs": {
       "accounting": {

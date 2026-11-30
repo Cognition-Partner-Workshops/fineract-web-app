@@ -59,6 +59,14 @@
             {{ 'labels.inputs.Password' | translate }}
             <strong>{{ 'labels.commons.pass is required' | translate }}</strong>
           </mat-error>
+        } @else if (loginForm.controls.password.hasError('minlength')) {
+          <mat-error>
+            {{ 'labels.inputs.Password' | translate }}
+            <strong>{{
+              'labels.commons.pass min length'
+                | translate: { length: loginForm.controls.password.errors?.minlength?.requiredLength }
+            }}</strong>
+          </mat-error>
         }
       </mat-form-field>
 

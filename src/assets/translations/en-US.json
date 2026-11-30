@@ -848,7 +848,8 @@
       "is": "is",
       "Is": "is",
       "is required": "is required",
-      "pass is required": "is required(min length 12)",
+      "pass is required": "is required",
+      "pass min length": "must be at least {{length}} characters",
       "least one uppercase": "least one uppercase",
       "lowercase and special character": "lowercase and special character",
       "must be": "must be",
@@ -1257,7 +1258,15 @@
       "Date": "Date",
       "Secure & Reliable": "Secure & Reliable",
       "Community Driven": "Community Driven",
-      "Global Impact": "Global Impact"
+      "Global Impact": "Global Impact",
+      "Client Photo": "Client photo",
+      "Savings Account Image": "Savings account image",
+      "Shares Account Image": "Shares account image",
+      "Group Image": "Group image",
+      "Center Image": "Center image",
+      "Fixed Deposit Account Image": "Fixed deposit account image",
+      "Recurring Deposit Account Image": "Recurring deposit account image",
+      "User Profile": "User profile"
     },
     "inputs": {
       "accounting": {
