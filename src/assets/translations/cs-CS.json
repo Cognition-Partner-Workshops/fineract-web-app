@@ -845,6 +845,8 @@
       "is": "je",
       "Is": "Je",
       "is required": "je požadováno",
+      "pass is required": "je požadováno",
+      "pass min length": "musí mít alespoň {{length}} znaků",
       "least one uppercase": "alespoň jedno velké písmeno",
       "lowercase and special character": "malá písmena a speciální znak",
       "must be": "musí být",

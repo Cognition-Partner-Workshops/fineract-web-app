@@ -845,6 +845,8 @@
       "is": "est",
       "Is": "Est",
       "is required": "est requis",
+      "pass is required": "est requis",
+      "pass min length": "doit contenir au moins {{length}} caractères",
       "least one uppercase": "au moins une majuscule",
       "lowercase and special character": "minuscules et caractères spéciaux",
       "must be": "doit être",
