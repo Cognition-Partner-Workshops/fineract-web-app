@@ -96,7 +96,8 @@ const routes: Routes = [
               resolve: {
                 clientAccountsData: ClientAccountsResolver,
                 clientChargesData: ClientChargesResolver,
-                clientCollateralData: ClientCollateralResolver
+                clientCollateralData: ClientCollateralResolver,
+                clientSummary: ClientSummaryResolver
               }
             },
             {
