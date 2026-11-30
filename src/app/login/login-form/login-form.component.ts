@@ -9,6 +9,7 @@
 /** Angular Imports */
 import { Component, OnInit, inject } from '@angular/core';
 import { FormGroup, FormBuilder, Validators } from '@angular/forms';
+import { TranslateService } from '@ngx-translate/core';
 
 /** rxjs Imports */
 import { finalize } from 'rxjs/operators';
@@ -43,6 +44,7 @@ import { environment } from '../../../environments/environment';
 export class LoginFormComponent implements OnInit {
   private formBuilder = inject(FormBuilder);
   private authenticationService = inject(AuthenticationService);
+  private translateService = inject(TranslateService);
 
   /** Login form group. */
   loginForm: FormGroup;
@@ -134,18 +136,19 @@ export class LoginFormComponent implements OnInit {
   }
 
   /**
-   * Returns the appropriate error message for the specified form control.
+   * Returns the translated error message for the specified form control.
    *
    * @param {string} controlName - The name of the form control.
    * @returns {string} - The error message.
    */
-
   getErrorMessage(controlName: string): string {
     const control = this.loginForm.get(controlName);
     if (control?.hasError('required')) {
-      return 'This field is required';
+      return this.translateService.instant('labels.commons.is required');
     } else if (control?.hasError('minlength')) {
-      return `Minimum length is ${control.errors?.minlength.requiredLength}`;
+      return this.translateService.instant('labels.commons.must be at least characters', {
+        requiredLength: control.errors?.minlength.requiredLength
+      });
     }
     return '';
   }
